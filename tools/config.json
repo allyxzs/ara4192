@@ -1,0 +1,33 @@
+{
+ "n": 4192,
+ "name": "Pet Emergencies Caregiver",
+ "function": "Daily-care assistant for pet emergencies with a checklist, notes and warning signs",
+ "palette": "#f87171",
+ "layout": "tower",
+ "port": 41920,
+ "defaults": [
+  12.0,
+  7.0,
+  2.0,
+  4.0
+ ],
+ "result": [
+  5.0,
+  1.25,
+  12.0,
+  58.33
+ ],
+ "inputs": [
+  "Checklist items",
+  "Checked today",
+  "Checks per day",
+  "Days in this cycle"
+ ],
+ "outputs": [
+  "Items still open",
+  "Needed per day",
+  "Projected checked",
+  "Checked so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"34\" width=\"80\" height=\"62\" rx=\"14\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"8\"/><path d=\"M60 48 v34 M43 65 h34\" stroke=\"#f87171\" stroke-width=\"10\" stroke-linecap=\"round\"/></svg>"
+}
