@@ -1,0 +1,10 @@
+name: ara4192
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Pet Emergencies Caregiver — Daily-care assistant for pet emergencies with a checklist, notes and warning signs (ARA 4192, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4192:
+    main: src/main.cr
